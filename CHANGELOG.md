@@ -2,7 +2,7 @@
 
 Every release is listed here, newest first. Version numbers follow semantic versioning.
 
-## 0.1.0 (not released yet)
+## 0.1.0 - 2026-12-25
 
 First public version. An early release: read "Known limits" in the README.
 
