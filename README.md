@@ -54,7 +54,7 @@ task list in a file.
 
 ### Copy the folder
 
-This is how the skill has been used so far.
+This route keeps the short command, `/sitrep`. The skill was used this way while it was built.
 
 macOS and Linux:
 
@@ -77,7 +77,7 @@ Then type `/sitrep` in any session. If the command does not show up, start a new
 To use it in one project only, copy the `sitrep` folder into `.claude/skills/` in that project.
 To remove it, delete the folder.
 
-### As a plugin (tried once)
+### As a plugin
 
 ```bash
 claude plugin install sitrep-tracker --marketplace mayurbt12/sitrep-tracker
@@ -85,12 +85,12 @@ claude plugin install sitrep-tracker --marketplace mayurbt12/sitrep-tracker
 
 As a plugin the command is `/sitrep-tracker:sitrep`.
 
-What has been tried: the plugin was installed once, from a local folder, with this command
-and a folder path in place of `mayurbt12/sitrep-tracker`. The skill ran, and Claude Code filled
-the session ID into its text, which the tracker file depends on.
+What has been tried, on one Windows machine: this command installed the plugin from GitHub,
+with no copied folder beside it. The skill then ran in the terminal version of Claude Code,
+and Claude Code filled the session ID into its text, which the tracker file depends on. In
+the command menu, typing `/sit` brought the command up as the first entry.
 
-What has not been tried: an install from GitHub, and a machine that does not also have the
-copied folder.
+What has not been tried: updating an installed plugin to a newer version.
 
 ## Known limits
 
@@ -104,8 +104,8 @@ copied folder.
 - **No real compaction test yet.** Surviving compaction is the reason for the tracker, and it
   has only been tested with a stand-in: a session that was given a summary in place of its
   history.
-- **Tested on Windows only,** in the Claude Code extension for VS Code. The terminal version,
-  macOS and Linux have not been tried.
+- **Tested on Windows only,** in the Claude Code extension for VS Code and, once, in the
+  terminal version. macOS and Linux have not been tried.
 - **The session ID.** The skill expects Claude Code to fill `${CLAUDE_SESSION_ID}` into its
   text. If that does not happen, it looks for the ID in two places that are not documented. If
   it finds no ID, it tells you and leaves the tracker alone.
