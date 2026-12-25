@@ -77,7 +77,7 @@ Then type `/sitrep` in any session. If the command does not show up, start a new
 To use it in one project only, copy the `sitrep` folder into `.claude/skills/` in that project.
 To remove it, delete the folder.
 
-### As a plugin (not tested yet)
+### As a plugin (tried once)
 
 ```bash
 claude plugin install sitrep-tracker --marketplace mayurbt12/sitrep-tracker
@@ -85,9 +85,12 @@ claude plugin install sitrep-tracker --marketplace mayurbt12/sitrep-tracker
 
 As a plugin the command is `/sitrep-tracker:sitrep`.
 
-This route passes `claude plugin validate`, but nobody has installed it this way yet. One
-thing is not confirmed: that Claude Code fills the session ID into the skill text when the
-skill runs from a plugin. The tracker file depends on that.
+What has been tried: the plugin was installed once, from a local folder, with this command
+and a folder path in place of `mayurbt12/sitrep-tracker`. The skill ran, and Claude Code filled
+the session ID into its text, which the tracker file depends on.
+
+What has not been tried: an install from GitHub, and a machine that does not also have the
+copied folder.
 
 ## Known limits
 
