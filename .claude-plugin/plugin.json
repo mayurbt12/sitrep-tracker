@@ -1,0 +1,11 @@
+{
+  "name": "sitrep-tracker",
+  "version": "0.1.0",
+  "description": "A /sitrep command for Claude Code: a four-point status report on the session's own work, plus a task tracker file that survives context compaction.",
+  "author": {
+    "name": "mayurbt12"
+  },
+  "homepage": "https://github.com/mayurbt12/sitrep-tracker",
+  "repository": "https://github.com/mayurbt12/sitrep-tracker",
+  "license": "MIT"
+}

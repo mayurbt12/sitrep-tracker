@@ -1,0 +1,9 @@
+# Private notes for AI sessions on the maintainer's machine. Never commit.
+CLAUDE.md
+
+# Local Claude Code state: settings and session trackers.
+.claude/
+
+# Operating system files.
+.DS_Store
+Thumbs.db

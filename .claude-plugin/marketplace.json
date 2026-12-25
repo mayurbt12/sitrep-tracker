@@ -1,0 +1,15 @@
+{
+  "name": "sitrep-tracker",
+  "description": "Marketplace for the sitrep-tracker plugin: a /sitrep status report and task tracker for Claude Code.",
+  "owner": {
+    "name": "mayurbt12",
+    "url": "https://github.com/mayurbt12"
+  },
+  "plugins": [
+    {
+      "name": "sitrep-tracker",
+      "source": "./",
+      "description": "A /sitrep command: a four-point status report on the session's own work, plus a task tracker file that survives context compaction."
+    }
+  ]
+}
